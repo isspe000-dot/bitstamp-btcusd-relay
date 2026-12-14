@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "market": "BTC/USD",
+  "interval_seconds": 60,
+  "as_of_date_kst": "2026-12-14",
+  "started_at_utc": "2026-12-14T09:58:43.909746+00:00",
+  "previous": {
+    "date_kst": "2026-12-13",
+    "candle_open_kst": "2026-12-13T06:59:00+09:00",
+    "candle_closed_kst": "2026-12-13T07:00:00+09:00",
+    "expected_timestamp_unix": 1797112740,
+    "bitstamp": {
+      "status": "verified",
+      "source_url": "https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=60&limit=4&end=1797112800&exclude_current_candle=true",
+      "requested_at_utc": "2026-12-14T09:58:43.909795+00:00",
+      "timestamp_unix": 1797112740,
+      "close_usd": "47992.54",
+      "error": null
+    },
+    "backfilled": true,
+    "kraken_comparison": null
+  },
+  "current": {
+    "date_kst": "2026-12-14",
+    "candle_open_kst": "2026-12-14T06:59:00+09:00",
+    "candle_closed_kst": "2026-12-14T07:00:00+09:00",
+    "expected_timestamp_unix": 1797199140,
+    "bitstamp": {
+      "status": "verified",
+      "source_url": "https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=60&limit=4&end=1797199200&exclude_current_candle=true",
+      "requested_at_utc": "2026-12-14T09:58:44.505654+00:00",
+      "timestamp_unix": 1797199140,
+      "close_usd": "47869.44",
+      "error": null
+    },
+    "backfilled": true,
+    "kraken_comparison": null
+  }
+}
