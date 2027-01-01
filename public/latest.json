@@ -2,25 +2,9 @@
   "schema_version": 1,
   "market": "BTC/USD",
   "interval_seconds": 60,
-  "as_of_date_kst": "2026-12-31",
-  "started_at_utc": "2026-12-31T02:38:30.112690+00:00",
+  "as_of_date_kst": "2027-01-01",
+  "started_at_utc": "2027-01-01T02:42:32.145318+00:00",
   "previous": {
-    "date_kst": "2026-12-30",
-    "candle_open_kst": "2026-12-30T06:59:00+09:00",
-    "candle_closed_kst": "2026-12-30T07:00:00+09:00",
-    "expected_timestamp_unix": 1798581540,
-    "bitstamp": {
-      "status": "verified",
-      "source_url": "https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=60&limit=4&end=1798581600&exclude_current_candle=true",
-      "requested_at_utc": "2026-12-31T02:38:30.112742+00:00",
-      "timestamp_unix": 1798581540,
-      "close_usd": "48085.49",
-      "error": null
-    },
-    "backfilled": true,
-    "kraken_comparison": null
-  },
-  "current": {
     "date_kst": "2026-12-31",
     "candle_open_kst": "2026-12-31T06:59:00+09:00",
     "candle_closed_kst": "2026-12-31T07:00:00+09:00",
@@ -28,9 +12,25 @@
     "bitstamp": {
       "status": "verified",
       "source_url": "https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=60&limit=4&end=1798668000&exclude_current_candle=true",
-      "requested_at_utc": "2026-12-31T02:38:30.702344+00:00",
+      "requested_at_utc": "2027-01-01T02:42:32.145356+00:00",
       "timestamp_unix": 1798667940,
       "close_usd": "48809.75",
+      "error": null
+    },
+    "backfilled": true,
+    "kraken_comparison": null
+  },
+  "current": {
+    "date_kst": "2027-01-01",
+    "candle_open_kst": "2027-01-01T06:59:00+09:00",
+    "candle_closed_kst": "2027-01-01T07:00:00+09:00",
+    "expected_timestamp_unix": 1798754340,
+    "bitstamp": {
+      "status": "verified",
+      "source_url": "https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=60&limit=4&end=1798754400&exclude_current_candle=true",
+      "requested_at_utc": "2027-01-01T02:42:32.354441+00:00",
+      "timestamp_unix": 1798754340,
+      "close_usd": "49357.12",
       "error": null
     },
     "backfilled": true,
